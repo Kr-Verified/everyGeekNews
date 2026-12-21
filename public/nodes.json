@@ -1,5 +1,1233 @@
 [
   {
+    "id": "N-20261221-01",
+    "topic": "biz",
+    "title": "솔레노이드 9개와 정밀한 타이밍 제어로 픽셀 450개 뒤집기 [동영상]",
+    "tags": [
+      "솔레노이드",
+      "개와",
+      "정밀한",
+      "타이밍"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "FlipTrack은 모터 하나로 캐리지를 이동시키면서 ESP32로 솔레노이드 9개를 제어하는 기계식 디스플레이로, 실제 제작한 배열은 441픽셀로 구성됨 ...",
+    "keyPoints": [
+      "FlipTrack은 모터 하나로 캐리지를 이동시키면서 ESP32로 솔레노이드 9개를 제어하는 기계식 디스플레이로, 실제 제작한 배열은 441픽셀로 구성됨 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "솔레노이드 9개와 정밀한 타이밍 제어로 픽셀 450개 뒤집기 [동영상]",
+        "source": "GeekNews",
+        "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+      }
+    ],
+    "similar": [
+      "N-20260827-23",
+      "N-20261117-36",
+      "N-20260227-13"
+    ]
+  },
+  {
+    "id": "N-20261221-02",
+    "topic": "ai",
+    "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+    "tags": [
+      "muse",
+      "video",
+      "소리가",
+      "있는"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "Muse Video 2는 텍스트와 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 생성함 720p 해상도로 4~30초 길이의 영상을 만들 수 있으...",
+    "keyPoints": [
+      "Muse Video 2는 텍스트와 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 생성함 720p 해상도로 4~30초 길이의 영상을 만들 수 있으..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+        "source": "GeekNews",
+        "url": "https://dev.meta.ai/models/muse-video"
+      }
+    ],
+    "similar": [
+      "N-20260106-04",
+      "N-20260224-11",
+      "N-20260908-30"
+    ]
+  },
+  {
+    "id": "N-20261221-03",
+    "topic": "biz",
+    "title": "macOS에 17년간 숨어 있던 버그",
+    "tags": [
+      "macos",
+      "년간",
+      "숨어",
+      "있던"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "macOS의 install -C 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 0바이트로 보이게 만드는 버그가 발견됨 원본과 대상 파일의 내...",
+    "keyPoints": [
+      "macOS의 install -C 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 0바이트로 보이게 만드는 버그가 발견됨 원본과 대상 파일의 내..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "macOS에 17년간 숨어 있던 버그",
+        "source": "GeekNews",
+        "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+      }
+    ],
+    "similar": [
+      "N-20261018-08",
+      "N-20260425-06",
+      "N-20261206-23"
+    ]
+  },
+  {
+    "id": "N-20261221-04",
+    "topic": "biz",
+    "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+    "tags": [
+      "ggrep",
+      "go",
+      "simd",
+      "lazy"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽...",
+    "keyPoints": [
+      "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=39378"
+      }
+    ],
+    "similar": [
+      "N-20260925-03",
+      "N-20260728-04",
+      "N-20260819-04"
+    ]
+  },
+  {
+    "id": "N-20261221-05",
+    "topic": "biz",
+    "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
+    "tags": [
+      "google",
+      "많은",
+      "검색",
+      "결과를"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "Google 검색 결과는 세 번째 페이지까지 계정 없이 볼 수 있지만, 다음 페이지로 넘어가려면 Google 계정으로 로그인해야 함 Google은 대규모 자동...",
+    "keyPoints": [
+      "Google 검색 결과는 세 번째 페이지까지 계정 없이 볼 수 있지만, 다음 페이지로 넘어가려면 Google 계정으로 로그인해야 함 Google은 대규모 자동..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
+        "source": "GeekNews",
+        "url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
+      }
+    ],
+    "similar": [
+      "N-20261218-03",
+      "N-20261126-20",
+      "N-20260518-17"
+    ]
+  },
+  {
+    "id": "N-20261221-06",
+    "topic": "oss",
+    "title": "Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록",
+    "tags": [
+      "구독",
+      "해지",
+      "바로가기",
+      "개와"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "Cancel-Without-Pain은 구독 서비스, 통신사, 헬스장, 항공사, 은행 등의 해지 경로와 환불 규정을 정리한 오픈소스 소비자 가이드임 여러 단계에 ...",
+    "keyPoints": [
+      "Cancel-Without-Pain은 구독 서비스, 통신사, 헬스장, 항공사, 은행 등의 해지 경로와 환불 규정을 정리한 오픈소스 소비자 가이드임 여러 단계에 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록",
+        "source": "GeekNews",
+        "url": "https://github.com/hitxueliang/cancel-without-pain"
+      }
+    ],
+    "similar": [
+      "N-20260320-24",
+      "N-20260919-13",
+      "N-20260510-09"
+    ]
+  },
+  {
+    "id": "N-20261221-07",
+    "topic": "biz",
+    "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+    "tags": [
+      "모든",
+      "사용자의",
+      "gemini",
+      "채팅"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필...",
+    "keyPoints": [
+      "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+        "source": "GeekNews",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      }
+    ],
+    "similar": [
+      "N-20260123-15",
+      "N-20261214-31",
+      "N-20261111-26"
+    ]
+  },
+  {
+    "id": "N-20261221-08",
+    "topic": "ai",
+    "title": "Ask HN: AI의 미래는 어떨까요?",
+    "tags": [
+      "ai",
+      "미래는",
+      "어떨까요"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "AI가 이미 모든 소프트웨어 업무를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 ...",
+    "keyPoints": [
+      "AI가 이미 모든 소프트웨어 업무를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Ask HN: AI의 미래는 어떨까요?",
+        "source": "GeekNews",
+        "url": "https://news.ycombinator.com/item?id=50977135"
+      }
+    ],
+    "similar": [
+      "N-20260407-08",
+      "N-20260911-13",
+      "N-20260815-02"
+    ]
+  },
+  {
+    "id": "N-20261221-09",
+    "topic": "biz",
+    "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
+    "tags": [
+      "블루베리를",
+      "먹으면",
+      "인지",
+      "기능과"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류가 유의하게 ...",
+    "keyPoints": [
+      "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류가 유의하게 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
+        "source": "GeekNews",
+        "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+      }
+    ],
+    "similar": [
+      "N-20260831-27",
+      "N-20260308-11",
+      "N-20260721-05"
+    ]
+  },
+  {
+    "id": "N-20261221-10",
+    "topic": "ai",
+    "title": "3FS: 고성능 분산 파일 시스템",
+    "tags": [
+      "fs",
+      "고성능",
+      "분산",
+      "파일"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "AI 학습과 추론을 위해 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 네트워크 대역폭을 결합해 데이터 위치에 구애받지 않는 공유 스토리지를 ...",
+    "keyPoints": [
+      "AI 학습과 추론을 위해 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 네트워크 대역폭을 결합해 데이터 위치에 구애받지 않는 공유 스토리지를 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "3FS: 고성능 분산 파일 시스템",
+        "source": "GeekNews",
+        "url": "https://github.com/deepseek-ai/3fs"
+      }
+    ],
+    "similar": [
+      "N-20260515-08",
+      "N-20260307-05",
+      "N-20261013-25"
+    ]
+  },
+  {
+    "id": "N-20261221-11",
+    "topic": "biz",
+    "title": "Ask HN: 여러분은 2027년에 어떤 일이 일어날 것으로 예상하시나요?",
+    "tags": [
+      "여러분은",
+      "년에",
+      "어떤",
+      "일이"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "2027년에 대한 예측은 긴 문단 대신 목록 형식으로 작성하면 됨 목록의 각 항목에는 예측을 하나씩만 적어야 함 2018년부터 2026년까지는 매년 올...",
+    "keyPoints": [
+      "2027년에 대한 예측은 긴 문단 대신 목록 형식으로 작성하면 됨 목록의 각 항목에는 예측을 하나씩만 적어야 함 2018년부터 2026년까지는 매년 올..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Ask HN: 여러분은 2027년에 어떤 일이 일어날 것으로 예상하시나요?",
+        "source": "GeekNews",
+        "url": "https://news.ycombinator.com/item?id=50977627"
+      }
+    ],
+    "similar": [
+      "N-20260713-02",
+      "N-20260323-15",
+      "N-20261210-37"
+    ]
+  },
+  {
+    "id": "N-20261221-12",
+    "topic": "biz",
+    "title": "Show GN: 톡플러그인 - 피클, Dot이 내 카톡도 읽게 하는 법",
+    "tags": [
+      "톡플러그인",
+      "피클",
+      "dot",
+      "카톡도"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "오늘 받은 카톡에서 중요한 공지랑 약속만 알려줘.",
+    "keyPoints": [
+      "오늘 받은 카톡에서 중요한 공지랑 약속만 알려줘.",
+      "밀린 단톡방을 하나씩 열어보는 대신 피클에 이렇게 물어보고 싶어서, 갤럭시용 앱 톡플러그인..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show GN: 톡플러그인 - 피클, Dot이 내 카톡도 읽게 하는 법",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=39370"
+      }
+    ],
+    "similar": [
+      "N-20261003-44",
+      "N-20261130-24",
+      "N-20260331-06"
+    ]
+  },
+  {
+    "id": "N-20261221-13",
+    "topic": "biz",
+    "title": "디지털 수채화 엽서",
+    "tags": [
+      "디지털",
+      "수채화",
+      "엽서"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "본문을 확보하지 못해 요약을 제공할 수 없습니다. 원문 링크에서 확인해 주세요.",
+    "keyPoints": [],
+    "related": [],
+    "sources": [
+      {
+        "title": "디지털 수채화 엽서",
+        "source": "GeekNews",
+        "url": "https://postcards.olup.me/windward-point"
+      }
+    ],
+    "similar": [
+      "N-20260622-04",
+      "N-20260826-08",
+      "N-20260127-03"
+    ]
+  },
+  {
+    "id": "N-20261221-14",
+    "topic": "biz",
+    "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
+    "tags": [
+      "엑스레이",
+      "필름과",
+      "메스로",
+      "그림을"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 그라펠(grapel) 기법을 발명함 필름 표면...",
+    "keyPoints": [
+      "은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 그라펠(grapel) 기법을 발명함 필름 표면..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
+        "source": "GeekNews",
+        "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+      }
+    ],
+    "similar": [
+      "N-20260630-28",
+      "N-20260616-02",
+      "N-20260308-07"
+    ]
+  },
+  {
+    "id": "N-20261221-15",
+    "topic": "oss",
+    "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+    "tags": [
+      "esp-dect",
+      "별도",
+      "dect",
+      "없이"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있...",
+    "keyPoints": [
+      "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+        "source": "GeekNews",
+        "url": "https://github.com/gianklug/esp-dect"
+      }
+    ],
+    "similar": [
+      "N-20261218-19",
+      "N-20260713-11",
+      "N-20261124-33"
+    ]
+  },
+  {
+    "id": "N-20261221-16",
+    "topic": "sec",
+    "title": "40C3 행사 일정표",
+    "tags": [
+      "c3",
+      "행사",
+      "일정표"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "40C3가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 ...",
+    "keyPoints": [
+      "40C3가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "40C3 행사 일정표",
+        "source": "GeekNews",
+        "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+      }
+    ],
+    "similar": [
+      "N-20260917-03",
+      "N-20261129-13",
+      "N-20261016-12"
+    ]
+  },
+  {
+    "id": "N-20261221-17",
+    "topic": "biz",
+    "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+    "tags": [
+      "차량",
+      "번호판",
+      "인식",
+      "카메라"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "펜실베이니아주 전역에 자동 번호판 인식 카메라가 널리 보급됨 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상임 이 추산에는 Floc...",
+    "keyPoints": [
+      "펜실베이니아주 전역에 자동 번호판 인식 카메라가 널리 보급됨 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상임 이 추산에는 Floc..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+        "source": "GeekNews",
+        "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"
+      }
+    ],
+    "similar": [
+      "N-20260222-32",
+      "N-20261115-37",
+      "N-20260515-25"
+    ]
+  },
+  {
+    "id": "N-20261221-18",
+    "topic": "ai",
+    "title": "이미 너무 늦었다 - 지오핫이 말하는 AI와 지식재산권의 종말",
+    "tags": [
+      "이미",
+      "너무",
+      "늦었다",
+      "지오핫이"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "comma.ai와 tinygrad를 만든 조지 호츠(geohot) 는 AI로 디지털 생산 비용이 0에 가까워지면서, 지난 40년간 미국 경제가 보상해 온 지식재산권 중...",
+    "keyPoints": [
+      "comma.ai와 tinygrad를 만든 조지 호츠(geohot) 는 AI로 디지털 생산 비용이 0에 가까워지면서, 지난 40년간 미국 경제가 보상해 온 지식재산권 중..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "이미 너무 늦었다 - 지오핫이 말하는 AI와 지식재산권의 종말",
+        "source": "GeekNews",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+      }
+    ],
+    "similar": [
+      "N-20261125-20",
+      "N-20260423-24",
+      "N-20260425-23"
+    ]
+  },
+  {
+    "id": "N-20261221-19",
+    "topic": "biz",
+    "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+    "tags": [
+      "캐나다",
+      "토양에서",
+      "결핵균을",
+      "표적으로"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효...",
+    "keyPoints": [
+      "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+        "source": "GeekNews",
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/"
+      }
+    ],
+    "similar": [
+      "N-20260128-08",
+      "N-20261031-31",
+      "N-20261018-08"
+    ]
+  },
+  {
+    "id": "N-20261221-20",
+    "topic": "biz",
+    "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
+    "tags": [
+      "당국",
+      "우유와",
+      "소고기서",
+      "하수"
+    ],
+    "date": "2026-12-21",
+    "popularity": 55,
+    "oneLiner": "미국 연방 당국은 약 20년 전 오염된 하수 슬러지 비료를 쓴 목장의 소에서 과불화화합물(PFAS)을 확인했지만, 농업계에 미칠 파장을 우려해 검사 ...",
+    "keyPoints": [
+      "미국 연방 당국은 약 20년 전 오염된 하수 슬러지 비료를 쓴 목장의 소에서 과불화화합물(PFAS)을 확인했지만, 농업계에 미칠 파장을 우려해 검사 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
+        "source": "GeekNews",
+        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+      }
+    ],
+    "similar": [
+      "N-20261109-28",
+      "N-20261203-05",
+      "N-20260513-13"
+    ]
+  },
+  {
+    "id": "N-20261220-01",
+    "topic": "web",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "tags": [
+      "web",
+      "browser",
+      "going",
+      "down"
+    ],
+    "date": "2026-12-20",
+    "popularity": 95,
+    "oneLiner": "I'm John, the solo dev behind Canvas Browser.",
+    "keyPoints": [
+      "I'm John, the solo dev behind Canvas Browser.",
+      "I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?",
+      "After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50975131"
+      }
+    ],
+    "similar": [
+      "N-20260719-08",
+      "N-20260130-12",
+      "N-20261109-31"
+    ]
+  },
+  {
+    "id": "N-20261220-02",
+    "topic": "biz",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "tags": [
+      "claudnt",
+      "chatbot",
+      "refuse",
+      "every"
+    ],
+    "date": "2026-12-20",
+    "popularity": 95,
+    "oneLiner": "How can I not help you today?",
+    "keyPoints": [
+      "How can I not help you today?"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Claudnt: A chatbot that refuses every request",
+        "source": "Hacker News",
+        "url": "https://www.daniellitt.com/research-preview/"
+      }
+    ],
+    "similar": [
+      "N-20260424-02",
+      "N-20260911-14",
+      "N-20260816-02"
+    ]
+  },
+  {
+    "id": "N-20261220-03",
+    "topic": "ai",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "tags": [
+      "rank",
+      "conjecture",
+      "birch",
+      "swinnerton-dyer"
+    ],
+    "date": "2026-12-20",
+    "popularity": 95,
+    "oneLiner": "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+    "keyPoints": [
+      "https://github.com/openai/math/tree/82134501e62799757b9ca899..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "source": "Hacker News",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      }
+    ],
+    "similar": [
+      "N-20260506-04",
+      "N-20261027-26",
+      "N-20261206-18"
+    ]
+  },
+  {
+    "id": "N-20261220-04",
+    "topic": "biz",
+    "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
+    "tags": [
+      "연봉체크",
+      "국민연금",
+      "데이터로",
+      "회사"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "궁금한 회사의 추정 연봉과 입·퇴사 흐름을 로그인 없이 찾아볼 수 있습니다.",
+    "keyPoints": [
+      "궁금한 회사의 추정 연봉과 입·퇴사 흐름을 로그인 없이 찾아볼 수 있습니다."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=39330"
+      }
+    ],
+    "similar": [
+      "N-20260528-01",
+      "N-20260725-13",
+      "N-20260922-01"
+    ]
+  },
+  {
+    "id": "N-20261220-05",
+    "topic": "biz",
+    "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+    "tags": [
+      "년에",
+      "나온",
+      "나눔고딕코딩",
+      "d2"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠.",
+    "keyPoints": [
+      "많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+        "source": "GeekNews",
+        "url": "https://kargn.as/ko_KR/posts/d2coding-korean-coding-fonts"
+      }
+    ],
+    "similar": [
+      "N-20260813-19",
+      "N-20260304-15",
+      "N-20260120-23"
+    ]
+  },
+  {
+    "id": "N-20261220-06",
+    "topic": "sys",
+    "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
+    "tags": [
+      "go-linux",
+      "go",
+      "프로세스",
+      "안에서"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "linux.New를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨 macOS와 Linu...",
+    "keyPoints": [
+      "linux.New를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨 macOS와 Linu..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
+        "source": "GeekNews",
+        "url": "https://github.com/goccy/go-linux"
+      }
+    ],
+    "similar": [
+      "N-20260922-02",
+      "N-20260311-05",
+      "N-20261128-35"
+    ]
+  },
+  {
+    "id": "N-20261220-07",
+    "topic": "ai",
+    "title": "π1 - 낯선 집에서도 요리를 준비하고 빨래를 개는 범용 로봇 AI",
+    "tags": [
+      "낯선",
+      "집에서도",
+      "요리를",
+      "준비하고"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "Physical Intelligence가 복잡한 지시를 여러 단계로 나눠 계획하고 로봇의 움직임까지 제어하는 로봇 파운데이션 모델 π1을 공개 이미지·영상·언...",
+    "keyPoints": [
+      "Physical Intelligence가 복잡한 지시를 여러 단계로 나눠 계획하고 로봇의 움직임까지 제어하는 로봇 파운데이션 모델 π1을 공개 이미지·영상·언..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "π1 - 낯선 집에서도 요리를 준비하고 빨래를 개는 범용 로봇 AI",
+        "source": "GeekNews",
+        "url": "https://www.pi.website/blog/pi1"
+      }
+    ],
+    "similar": [
+      "N-20260706-17",
+      "N-20260721-22",
+      "N-20260804-02"
+    ]
+  },
+  {
+    "id": "N-20261220-08",
+    "topic": "sec",
+    "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+    "tags": [
+      "password",
+      "보안",
+      "사고",
+      "분석"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "지난 11월 1Password 보안 사고는 가짜 채용 면접에서 시작됨.",
+    "keyPoints": [
+      "지난 11월 1Password 보안 사고는 가짜 채용 면접에서 시작됨.",
+      "공격자는 코딩 과제로 개발자의 개인 PC에 침투한 뒤 업무용 기기에서 GitHub 접근 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+        "source": "GeekNews",
+        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
+      }
+    ],
+    "similar": [
+      "N-20260407-01",
+      "N-20261125-21",
+      "N-20260903-06"
+    ]
+  },
+  {
+    "id": "N-20261220-09",
+    "topic": "biz",
+    "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+    "tags": [
+      "오늘도",
+      "털렸어",
+      "국내",
+      "개인정보"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매...",
+    "keyPoints": [
+      "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=39356"
+      }
+    ],
+    "similar": [
+      "N-20261030-37",
+      "N-20261106-25",
+      "N-20260826-10"
+    ]
+  },
+  {
+    "id": "N-20261220-10",
+    "topic": "ai",
+    "title": "Ask HN: AI 시대에도 라이선스를 지켜야 하는 이유는 뭘까요?",
+    "tags": [
+      "ai",
+      "시대에도",
+      "라이선스를",
+      "지켜야"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "모두가 AI를 쓰고, 거의 모든 AI 연구소가 사람들이 만든 데이터와 예술 작품, 코드 등을 라이선스 조건에 아랑곳하지 않고 학습에 사용한다고 가...",
+    "keyPoints": [
+      "모두가 AI를 쓰고, 거의 모든 AI 연구소가 사람들이 만든 데이터와 예술 작품, 코드 등을 라이선스 조건에 아랑곳하지 않고 학습에 사용한다고 가..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Ask HN: AI 시대에도 라이선스를 지켜야 하는 이유는 뭘까요?",
+        "source": "GeekNews",
+        "url": "https://news.ycombinator.com/item?id=50954030"
+      }
+    ],
+    "similar": [
+      "N-20260120-02",
+      "N-20260829-24",
+      "N-20260929-37"
+    ]
+  },
+  {
+    "id": "N-20261220-11",
+    "topic": "ai",
+    "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+    "tags": [
+      "ming-image",
+      "design",
+      "layer",
+      "이미지"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건...",
+    "keyPoints": [
+      "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+        "source": "GeekNews",
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
+      }
+    ],
+    "similar": [
+      "N-20261107-29",
+      "N-20260807-02",
+      "N-20260309-07"
+    ]
+  },
+  {
+    "id": "N-20261220-12",
+    "topic": "biz",
+    "title": "이제 Claude를 떠날 때다",
+    "tags": [
+      "이제",
+      "claude",
+      "떠날",
+      "때다"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "Yann LeCun이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema를 태그함 “Time to declaude”라는 문구를 인용함 여기서 declaude...",
+    "keyPoints": [
+      "Yann LeCun이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema를 태그함 “Time to declaude”라는 문구를 인용함 여기서 declaude..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "이제 Claude를 떠날 때다",
+        "source": "GeekNews",
+        "url": "https://twitter.com/ylecun/status/2134295429923676256"
+      }
+    ],
+    "similar": [
+      "N-20260401-27",
+      "N-20260630-28",
+      "N-20261102-07"
+    ]
+  },
+  {
+    "id": "N-20261220-13",
+    "topic": "ai",
+    "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+    "tags": [
+      "ai",
+      "이용한",
+      "스타트업",
+      "리서치"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개...",
+    "keyPoints": [
+      "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+        "source": "GeekNews",
+        "url": "https://tedfactory.com/books/ai-for-startup/"
+      }
+    ],
+    "similar": [
+      "N-20260721-28",
+      "N-20261009-05",
+      "N-20261219-40"
+    ]
+  },
+  {
+    "id": "N-20261220-14",
+    "topic": "biz",
+    "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+    "tags": [
+      "pyroad",
+      "초등학생용",
+      "파이썬",
+      "학습"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "초등학생(4~6학년)이 브라우저에서 실제 파이썬 코드를 쓰며 공부하는 사이트입니다.",
+    "keyPoints": [
+      "초등학생(4~6학년)이 브라우저에서 실제 파이썬 코드를 쓰며 공부하는 사이트입니다.",
+      "설치가 필요 없고, 첫 화면에서 로그인 없이 바로 체험해 볼 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=39353"
+      }
+    ],
+    "similar": [
+      "N-20260624-14",
+      "N-20261121-25",
+      "N-20260122-06"
+    ]
+  },
+  {
+    "id": "N-20261220-15",
+    "topic": "lang",
+    "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+    "tags": [
+      "가장",
+      "저렴하고",
+      "빠른",
+      "무검열"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이미지 입력을 지원함 100...",
+    "keyPoints": [
+      "Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이미지 입력을 지원함 100..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+        "source": "GeekNews",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+      }
+    ],
+    "similar": [
+      "N-20260910-01",
+      "N-20261217-21",
+      "N-20260909-06"
+    ]
+  },
+  {
+    "id": "N-20261220-16",
+    "topic": "biz",
+    "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+    "tags": [
+      "학술대회는",
+      "과부하에",
+      "걸렸고",
+      "동료"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도...",
+    "keyPoints": [
+      "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+        "source": "GeekNews",
+        "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html"
+      }
+    ],
+    "similar": [
+      "N-20260818-01",
+      "N-20261210-04",
+      "N-20261006-36"
+    ]
+  },
+  {
+    "id": "N-20261220-17",
+    "topic": "biz",
+    "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+    "tags": [
+      "cloudflare",
+      "핑거프린팅을",
+      "피하려는",
+      "사용자"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "본문을 확보하지 못해 요약을 제공할 수 없습니다. 원문 링크에서 확인해 주세요.",
+    "keyPoints": [],
+    "related": [],
+    "sources": [
+      {
+        "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+        "source": "GeekNews",
+        "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+      }
+    ],
+    "similar": [
+      "N-20261026-07",
+      "N-20260127-03",
+      "N-20260518-07"
+    ]
+  },
+  {
+    "id": "N-20261220-18",
+    "topic": "biz",
+    "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+    "tags": [
+      "dario",
+      "amodei",
+      "먹어라",
+      "국가별"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "접속자를 Dario Amodei에게 욕설을 보내는 사람들로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모...",
+    "keyPoints": [
+      "접속자를 Dario Amodei에게 욕설을 보내는 사람들로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+        "source": "GeekNews",
+        "url": "https://fuckdarioamodei.com"
+      }
+    ],
+    "similar": [
+      "N-20260304-03",
+      "N-20261209-22",
+      "N-20260914-11"
+    ]
+  },
+  {
+    "id": "N-20261220-19",
+    "topic": "ai",
+    "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+    "tags": [
+      "웹사이트에서",
+      "anthropic",
+      "트래픽",
+      "차단하기"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "Robotic은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러 및 서비스 IP 주소를 기반으로 트래픽을 차단하는 도구 Anthropic이 자체 ...",
+    "keyPoints": [
+      "Robotic은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러 및 서비스 IP 주소를 기반으로 트래픽을 차단하는 도구 Anthropic이 자체 ..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+        "source": "GeekNews",
+        "url": "https://github.com/LEXUGE/robotic"
+      }
+    ],
+    "similar": [
+      "N-20260829-02",
+      "N-20261105-11",
+      "N-20260330-17"
+    ]
+  },
+  {
+    "id": "N-20261220-20",
+    "topic": "lang",
+    "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
+    "tags": [
+      "typescript",
+      "content",
+      "mapper",
+      "api"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "TypeScript 7.1에 공식 컴파일러 플러그인 시스템인 Content Mappers가 도입돼 .sql, .toml, .vue 등 다양한 파일을 타입 정보와 함께 직접 가져올...",
+    "keyPoints": [
+      "TypeScript 7.1에 공식 컴파일러 플러그인 시스템인 Content Mappers가 도입돼 .sql, .toml, .vue 등 다양한 파일을 타입 정보와 함께 직접 가져올..."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
+        "source": "GeekNews",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers"
+      }
+    ],
+    "similar": [
+      "N-20261213-24",
+      "N-20260904-17",
+      "N-20260126-13"
+    ]
+  },
+  {
+    "id": "N-20261220-21",
+    "topic": "biz",
+    "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 눌러앉는다면?",
+    "tags": [
+      "클라우드의",
+      "쥐와",
+      "소프트웨어",
+      "바퀴벌레"
+    ],
+    "date": "2026-12-20",
+    "popularity": 55,
+    "oneLiner": "거대 언어 모델이 통째로 탈출할까 걱정하는 건 뉴욕에 살면서 야생마가 센트럴파크를 점령할까 걱정하는 격임.",
+    "keyPoints": [
+      "거대 언어 모델이 통째로 탈출할까 걱정하는 건 뉴욕에 살면서 야생마가 센트럴파크를 점령할까 걱정하는 격임."
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 눌러앉는다면?",
+        "source": "GeekNews",
+        "url": "https://idlewords.com/2026/10/cloud_rats_and_software_roaches.htm"
+      }
+    ],
+    "similar": [
+      "N-20261001-15",
+      "N-20261117-31",
+      "N-20260919-29"
+    ]
+  },
+  {
     "id": "N-20261219-21",
     "topic": "ai",
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -401,8 +1629,8 @@
     ],
     "similar": [
       "N-20261104-22",
-      "N-20261010-15",
-      "N-20261127-37"
+      "N-20261127-37",
+      "N-20261010-15"
     ]
   },
   {
@@ -1211,8 +2439,8 @@
     ],
     "similar": [
       "N-20260531-29",
-      "N-20260905-01",
-      "N-20261125-36"
+      "N-20261220-13",
+      "N-20260905-01"
     ]
   },
   {
@@ -1844,9 +3072,9 @@
       }
     ],
     "similar": [
+      "N-20261221-05",
       "N-20260518-17",
-      "N-20260521-15",
-      "N-20260803-02"
+      "N-20260521-15"
     ]
   },
   {
@@ -2177,8 +3405,8 @@
     ],
     "similar": [
       "N-20261106-15",
-      "N-20260308-04",
-      "N-20260709-21"
+      "N-20260709-21",
+      "N-20260308-04"
     ]
   },
   {
@@ -2236,8 +3464,8 @@
       }
     ],
     "similar": [
+      "N-20261221-15",
       "N-20260727-14",
-      "N-20261013-18",
       "N-20261209-25"
     ]
   },
@@ -2874,8 +4102,8 @@
     ],
     "similar": [
       "N-20260308-11",
-      "N-20261115-39",
-      "N-20260207-25"
+      "N-20261221-09",
+      "N-20261115-39"
     ]
   },
   {
@@ -3562,8 +4790,8 @@
     ],
     "similar": [
       "N-20260915-01",
-      "N-20260519-09",
-      "N-20261020-25"
+      "N-20261020-25",
+      "N-20260519-09"
     ]
   },
   {
@@ -5342,7 +6570,7 @@
     "similar": [
       "N-20260303-14",
       "N-20260303-08",
-      "N-20260515-05"
+      "N-20260314-10"
     ]
   },
   {
@@ -7776,7 +9004,7 @@
     "similar": [
       "N-20260927-05",
       "N-20260505-21",
-      "N-20261120-06"
+      "N-20261115-28"
     ]
   },
   {
@@ -8016,8 +9244,8 @@
     ],
     "similar": [
       "N-20260927-17",
-      "N-20260415-10",
-      "N-20260804-30"
+      "N-20261220-20",
+      "N-20260415-10"
     ]
   },
   {
@@ -8749,7 +9977,7 @@
     "similar": [
       "N-20260219-21",
       "N-20260402-01",
-      "N-20260418-21"
+      "N-20261002-09"
     ]
   },
   {
@@ -10422,8 +11650,8 @@
       }
     ],
     "similar": [
-      "N-20260304-03",
       "N-20260914-11",
+      "N-20260304-03",
       "N-20261212-02"
     ]
   },
@@ -11579,9 +12807,9 @@
       }
     ],
     "similar": [
+      "N-20261221-11",
       "N-20260115-22",
-      "N-20260213-08",
-      "N-20260214-09"
+      "N-20260213-08"
     ]
   },
   {
@@ -11731,8 +12959,8 @@
       }
     ],
     "similar": [
-      "N-20260713-08",
       "N-20260311-24",
+      "N-20260713-08",
       "N-20260811-12"
     ]
   },
@@ -11763,7 +12991,7 @@
     "similar": [
       "N-20260304-03",
       "N-20260201-26",
-      "N-20260914-11"
+      "N-20261220-18"
     ]
   },
   {
@@ -12321,7 +13549,7 @@
     "similar": [
       "N-20261205-30",
       "N-20261120-22",
-      "N-20260504-01"
+      "N-20260616-01"
     ]
   },
   {
@@ -13937,8 +15165,8 @@
       }
     ],
     "similar": [
-      "N-20260722-03",
       "N-20260126-27",
+      "N-20260722-03",
       "N-20261005-33"
     ]
   },
@@ -14517,7 +15745,7 @@
     "similar": [
       "N-20260423-28",
       "N-20261112-01",
-      "N-20260402-15"
+      "N-20261221-13"
     ]
   },
   {
@@ -15144,7 +16372,7 @@
     "similar": [
       "N-20261007-23",
       "N-20260330-05",
-      "N-20260827-23"
+      "N-20260409-25"
     ]
   },
   {
@@ -16028,8 +17256,8 @@
     ],
     "similar": [
       "N-20260610-24",
-      "N-20260818-21",
-      "N-20260516-27"
+      "N-20261220-03",
+      "N-20260818-21"
     ]
   },
   {
@@ -16361,8 +17589,8 @@
     ],
     "similar": [
       "N-20260929-24",
-      "N-20260331-06",
-      "N-20261130-24"
+      "N-20261130-24",
+      "N-20260331-06"
     ]
   },
   {
@@ -17317,7 +18545,7 @@
     "similar": [
       "N-20261212-29",
       "N-20261209-21",
-      "N-20261007-29"
+      "N-20261221-12"
     ]
   },
   {
@@ -18332,7 +19560,7 @@
     "similar": [
       "N-20260327-27",
       "N-20260921-36",
-      "N-20261128-35"
+      "N-20260716-24"
     ]
   },
   {
@@ -20912,9 +22140,9 @@
       }
     ],
     "similar": [
-      "N-20260913-03",
       "N-20260813-22",
-      "N-20261028-13"
+      "N-20260913-03",
+      "N-20260608-22"
     ]
   },
   {
@@ -22758,7 +23986,7 @@
     "similar": [
       "N-20261214-32",
       "N-20260121-05",
-      "N-20260117-04"
+      "N-20260804-06"
     ]
   },
   {
@@ -23067,8 +24295,8 @@
       }
     ],
     "similar": [
-      "N-20260904-13",
       "N-20260517-26",
+      "N-20260904-13",
       "N-20261127-03"
     ]
   },
@@ -25210,8 +26438,8 @@
     ],
     "similar": [
       "N-20260612-03",
-      "N-20260504-01",
-      "N-20260616-01"
+      "N-20260616-01",
+      "N-20260504-01"
     ]
   },
   {
@@ -25695,7 +26923,7 @@
     "similar": [
       "N-20261107-26",
       "N-20260720-03",
-      "N-20260221-07"
+      "N-20261221-05"
     ]
   },
   {
@@ -26575,8 +27803,8 @@
     ],
     "similar": [
       "N-20260910-01",
-      "N-20260117-09",
-      "N-20261111-33"
+      "N-20261111-33",
+      "N-20260117-09"
     ]
   },
   {
@@ -27275,8 +28503,8 @@
       }
     ],
     "similar": [
-      "N-20261105-21",
       "N-20260419-01",
+      "N-20261105-21",
       "N-20260504-08"
     ]
   },
@@ -29168,7 +30396,7 @@
     "similar": [
       "N-20260812-07",
       "N-20261019-02",
-      "N-20260426-04"
+      "N-20260423-27"
     ]
   },
   {
@@ -30320,7 +31548,7 @@
     "similar": [
       "N-20260327-22",
       "N-20260620-24",
-      "N-20260110-09"
+      "N-20260912-30"
     ]
   },
   {
@@ -32466,8 +33694,8 @@
     ],
     "similar": [
       "N-20261121-20",
-      "N-20260617-28",
-      "N-20260309-32"
+      "N-20260309-32",
+      "N-20260617-28"
     ]
   },
   {
@@ -33901,8 +35129,8 @@
     ],
     "similar": [
       "N-20260929-35",
-      "N-20260911-13",
-      "N-20260121-18"
+      "N-20260121-18",
+      "N-20260911-13"
     ]
   },
   {
@@ -35753,7 +36981,7 @@
     "similar": [
       "N-20261013-34",
       "N-20260325-15",
-      "N-20260526-05"
+      "N-20260906-17"
     ]
   },
   {
@@ -37792,8 +39020,8 @@
     ],
     "similar": [
       "N-20260420-01",
-      "N-20260110-03",
-      "N-20260626-08"
+      "N-20261221-01",
+      "N-20260110-03"
     ]
   },
   {
@@ -39756,7 +40984,7 @@
     "similar": [
       "N-20260111-08",
       "N-20261123-09",
-      "N-20261203-07"
+      "N-20261001-45"
     ]
   },
   {
@@ -40325,9 +41553,9 @@
       }
     ],
     "similar": [
+      "N-20261221-17",
       "N-20260222-32",
-      "N-20260409-01",
-      "N-20260322-17"
+      "N-20260409-01"
     ]
   },
   {
@@ -41193,7 +42421,7 @@
     "similar": [
       "N-20260818-01",
       "N-20260414-07",
-      "N-20261018-23"
+      "N-20260710-02"
     ]
   },
   {
@@ -42828,9 +44056,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260709-02",
-      "N-20260911-32",
-      "N-20261207-06"
+      "N-20260911-32"
     ]
   },
   {
@@ -42889,8 +44117,8 @@
     ],
     "similar": [
       "N-20261117-06",
-      "N-20260506-04",
-      "N-20261028-32"
+      "N-20261028-32",
+      "N-20260506-04"
     ]
   },
   {
@@ -43948,8 +45176,8 @@
       }
     ],
     "similar": [
-      "N-20261215-08",
       "N-20260502-13",
+      "N-20261215-08",
       "N-20260604-24"
     ]
   },
@@ -45161,7 +46389,7 @@
     "similar": [
       "N-20260727-19",
       "N-20260223-17",
-      "N-20261102-08"
+      "N-20260331-08"
     ]
   },
   {
@@ -51454,7 +52682,7 @@
     "similar": [
       "N-20260805-18",
       "N-20261005-06",
-      "N-20260812-10"
+      "N-20260729-27"
     ]
   },
   {
@@ -53131,8 +54359,8 @@
     ],
     "similar": [
       "N-20260513-09",
-      "N-20261020-06",
-      "N-20261212-07"
+      "N-20261212-07",
+      "N-20260719-29"
     ]
   },
   {
@@ -53466,7 +54694,7 @@
     "similar": [
       "N-20261112-20",
       "N-20260710-05",
-      "N-20260928-07"
+      "N-20260212-01"
     ]
   },
   {
@@ -54402,8 +55630,8 @@
     ],
     "similar": [
       "N-20261101-13",
-      "N-20261123-08",
-      "N-20261121-27"
+      "N-20261121-27",
+      "N-20261123-08"
     ]
   },
   {
@@ -54761,7 +55989,7 @@
     "similar": [
       "N-20260217-04",
       "N-20261209-07",
-      "N-20260506-21"
+      "N-20261012-02"
     ]
   },
   {
@@ -54941,9 +56169,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260618-24",
-      "N-20261028-34",
-      "N-20260313-18"
+      "N-20261028-34"
     ]
   },
   {
@@ -56074,8 +57302,8 @@
     ],
     "similar": [
       "N-20260603-02",
-      "N-20261215-34",
-      "N-20261216-03"
+      "N-20261216-03",
+      "N-20261215-34"
     ]
   },
   {
@@ -56650,7 +57878,7 @@
     "similar": [
       "N-20260627-21",
       "N-20261205-04",
-      "N-20260718-04"
+      "N-20260821-21"
     ]
   },
   {
@@ -57486,8 +58714,8 @@
       }
     ],
     "similar": [
-      "N-20261008-05",
       "N-20260526-16",
+      "N-20261008-05",
       "N-20260914-22"
     ]
   },
@@ -58363,8 +59591,8 @@
     ],
     "similar": [
       "N-20260729-02",
-      "N-20260923-14",
-      "N-20261123-05"
+      "N-20261220-09",
+      "N-20260923-14"
     ]
   },
   {
@@ -60011,8 +61239,8 @@
     ],
     "similar": [
       "N-20260227-17",
-      "N-20261119-02",
-      "N-20260412-31"
+      "N-20260412-31",
+      "N-20261119-02"
     ]
   },
   {
@@ -61072,9 +62300,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260826-08",
-      "N-20261102-38",
-      "N-20260802-21"
+      "N-20261102-38"
     ]
   },
   {
@@ -67476,8 +68704,8 @@
     ],
     "similar": [
       "N-20260705-08",
-      "N-20260726-05",
-      "N-20261215-16"
+      "N-20261220-17",
+      "N-20260726-05"
     ]
   },
   {
@@ -71221,7 +72449,7 @@
     "similar": [
       "N-20261019-13",
       "N-20260423-19",
-      "N-20260925-03"
+      "N-20260403-02"
     ]
   },
   {
@@ -73446,8 +74674,8 @@
     ],
     "similar": [
       "N-20260913-29",
-      "N-20260625-06",
-      "N-20260809-07"
+      "N-20260809-07",
+      "N-20260625-06"
     ]
   },
   {
@@ -74489,7 +75717,7 @@
     "similar": [
       "N-20261120-24",
       "N-20260329-11",
-      "N-20261121-23"
+      "N-20260327-12"
     ]
   },
   {
@@ -76304,8 +77532,8 @@
       }
     ],
     "similar": [
-      "N-20260614-01",
       "N-20261010-16",
+      "N-20260614-01",
       "N-20260727-09"
     ]
   },
@@ -78092,8 +79320,8 @@
       }
     ],
     "similar": [
-      "N-20260613-19",
       "N-20260127-21",
+      "N-20260613-19",
       "N-20260720-05"
     ]
   },
@@ -79332,7 +80560,7 @@
     "similar": [
       "N-20261216-35",
       "N-20260621-05",
-      "N-20261219-28"
+      "N-20260316-20"
     ]
   },
   {
@@ -83825,8 +85053,8 @@
       }
     ],
     "similar": [
-      "N-20260402-04",
       "N-20260614-17",
+      "N-20260402-04",
       "N-20261001-43"
     ]
   },
@@ -85223,8 +86451,8 @@
     ],
     "similar": [
       "N-20260908-30",
-      "N-20261002-37",
-      "N-20261002-15"
+      "N-20261002-15",
+      "N-20261002-37"
     ]
   },
   {
@@ -86916,7 +88144,7 @@
     "similar": [
       "N-20261010-15",
       "N-20260518-10",
-      "N-20260504-01"
+      "N-20260616-01"
     ]
   },
   {
@@ -89685,9 +90913,9 @@
       }
     ],
     "similar": [
+      "N-20261220-02",
       "N-20260603-10",
-      "N-20260206-19",
-      "N-20260212-16"
+      "N-20260206-19"
     ]
   },
   {
@@ -90199,7 +91427,7 @@
     "similar": [
       "N-20260201-20",
       "N-20260518-09",
-      "N-20260812-05"
+      "N-20261221-12"
     ]
   },
   {
@@ -90867,7 +92095,7 @@
     "similar": [
       "N-20260813-22",
       "N-20261113-27",
-      "N-20260323-11"
+      "N-20261212-08"
     ]
   },
   {
@@ -90927,7 +92155,7 @@
     "similar": [
       "N-20260816-22",
       "N-20260103-14",
-      "N-20260920-32"
+      "N-20261013-10"
     ]
   },
   {
@@ -93562,8 +94790,8 @@
       }
     ],
     "similar": [
-      "N-20260519-09",
       "N-20261020-25",
+      "N-20260519-09",
       "N-20260401-11"
     ]
   },
@@ -94711,8 +95939,8 @@
     ],
     "similar": [
       "N-20260313-05",
-      "N-20260630-28",
-      "N-20260625-01"
+      "N-20260625-01",
+      "N-20260630-28"
     ]
   },
   {
@@ -96041,8 +97269,8 @@
     ],
     "similar": [
       "N-20260824-18",
-      "N-20261127-15",
-      "N-20260814-10"
+      "N-20260814-10",
+      "N-20261127-15"
     ]
   },
   {
@@ -96667,7 +97895,7 @@
     "similar": [
       "N-20260819-04",
       "N-20260903-42",
-      "N-20260216-09"
+      "N-20260213-17"
     ]
   },
   {
@@ -97552,8 +98780,8 @@
     ],
     "similar": [
       "N-20261002-37",
-      "N-20260908-30",
-      "N-20260916-15"
+      "N-20260916-15",
+      "N-20260908-30"
     ]
   },
   {
@@ -98127,7 +99355,7 @@
     ],
     "similar": [
       "N-20260819-04",
-      "N-20260723-18",
+      "N-20261221-04",
       "N-20260408-32"
     ]
   },
@@ -99776,8 +101004,8 @@
       }
     ],
     "similar": [
-      "N-20261023-12",
       "N-20260414-12",
+      "N-20261023-12",
       "N-20260822-20"
     ]
   },
@@ -99806,9 +101034,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260519-05",
-      "N-20260930-26",
-      "N-20260703-16"
+      "N-20260930-26"
     ]
   },
   {
@@ -101139,7 +102367,7 @@
     "similar": [
       "N-20260103-13",
       "N-20260618-27",
-      "N-20261129-13"
+      "N-20261213-18"
     ]
   },
   {
@@ -105953,7 +107181,7 @@
     "similar": [
       "N-20260718-02",
       "N-20260224-09",
-      "N-20260922-13"
+      "N-20261003-35"
     ]
   },
   {
@@ -106799,9 +108027,9 @@
       }
     ],
     "similar": [
+      "N-20261221-16",
       "N-20260409-06",
-      "N-20260222-11",
-      "N-20261028-09"
+      "N-20260222-11"
     ]
   },
   {
@@ -107224,7 +108452,7 @@
     "similar": [
       "N-20261125-20",
       "N-20260425-23",
-      "N-20260426-07"
+      "N-20260315-03"
     ]
   },
   {
@@ -107991,7 +109219,7 @@
     "similar": [
       "N-20260915-07",
       "N-20260211-04",
-      "N-20261012-25"
+      "N-20261031-23"
     ]
   },
   {
@@ -109193,8 +110421,8 @@
       }
     ],
     "similar": [
-      "N-20260316-01",
       "N-20260522-04",
+      "N-20260316-01",
       "N-20260713-09"
     ]
   },
@@ -112836,8 +114064,8 @@
     ],
     "similar": [
       "N-20260915-30",
-      "N-20261007-29",
-      "N-20260908-01"
+      "N-20260908-01",
+      "N-20261007-29"
     ]
   },
   {
@@ -112898,8 +114126,8 @@
     ],
     "similar": [
       "N-20261112-09",
-      "N-20260308-01",
-      "N-20261202-04"
+      "N-20261202-04",
+      "N-20260308-01"
     ]
   },
   {
@@ -113118,9 +114346,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260906-25",
-      "N-20261112-01",
-      "N-20260827-04"
+      "N-20261112-01"
     ]
   },
   {
@@ -114542,7 +115770,7 @@
     "similar": [
       "N-20260815-04",
       "N-20260502-08",
-      "N-20261020-05"
+      "N-20260118-19"
     ]
   },
   {
@@ -114603,7 +115831,7 @@
     "similar": [
       "N-20260112-21",
       "N-20260109-07",
-      "N-20260820-18"
+      "N-20260506-19"
     ]
   },
   {
@@ -115882,8 +117110,8 @@
       }
     ],
     "similar": [
-      "N-20261020-25",
       "N-20260519-09",
+      "N-20261020-25",
       "N-20261216-35"
     ]
   },
@@ -117568,7 +118796,7 @@
     "similar": [
       "N-20260907-03",
       "N-20261014-01",
-      "N-20260622-07"
+      "N-20261112-07"
     ]
   },
   {
@@ -119436,7 +120664,7 @@
     "similar": [
       "N-20260119-17",
       "N-20261015-35",
-      "N-20260810-32"
+      "N-20261221-13"
     ]
   },
   {
@@ -119738,7 +120966,7 @@
     "similar": [
       "N-20261028-18",
       "N-20261025-01",
-      "N-20260930-05"
+      "N-20260915-08"
     ]
   },
   {
@@ -119827,8 +121055,8 @@
     ],
     "similar": [
       "N-20260916-15",
-      "N-20260910-31",
-      "N-20261205-01"
+      "N-20261205-01",
+      "N-20260910-31"
     ]
   },
   {
@@ -120385,7 +121613,7 @@
     "similar": [
       "N-20260921-36",
       "N-20260804-20",
-      "N-20261213-24"
+      "N-20261220-20"
     ]
   },
   {
@@ -122150,7 +123378,7 @@
     "similar": [
       "N-20261215-35",
       "N-20260915-26",
-      "N-20260328-22"
+      "N-20261020-47"
     ]
   },
   {
@@ -122820,7 +124048,7 @@
     "similar": [
       "N-20260804-17",
       "N-20261025-01",
-      "N-20261102-08"
+      "N-20260809-11"
     ]
   },
   {
@@ -124830,8 +126058,8 @@
     ],
     "similar": [
       "N-20260721-05",
-      "N-20260729-02",
-      "N-20260930-14"
+      "N-20261221-09",
+      "N-20260729-02"
     ]
   },
   {
@@ -126078,7 +127306,7 @@
     "similar": [
       "N-20261124-31",
       "N-20261105-11",
-      "N-20260503-15"
+      "N-20261220-19"
     ]
   },
   {
@@ -126504,9 +127732,9 @@
       }
     ],
     "similar": [
+      "N-20261220-02",
       "N-20261009-20",
-      "N-20261211-29",
-      "N-20260424-02"
+      "N-20261211-29"
     ]
   },
   {
@@ -126536,7 +127764,7 @@
     "similar": [
       "N-20260220-19",
       "N-20261127-01",
-      "N-20260926-13"
+      "N-20261220-17"
     ]
   },
   {
@@ -128134,8 +129362,8 @@
       }
     ],
     "similar": [
-      "N-20260907-28",
       "N-20261121-23",
+      "N-20260907-28",
       "N-20260424-07"
     ]
   },
@@ -128347,7 +129575,7 @@
     "similar": [
       "N-20261205-27",
       "N-20261002-01",
-      "N-20260525-10"
+      "N-20261221-01"
     ]
   },
   {
@@ -128707,9 +129935,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260919-32",
-      "N-20261105-27",
-      "N-20260507-06"
+      "N-20261105-27"
     ]
   },
   {
@@ -129067,8 +130295,8 @@
     ],
     "similar": [
       "N-20260421-14",
-      "N-20260819-08",
-      "N-20260911-32"
+      "N-20261221-13",
+      "N-20260819-08"
     ]
   },
   {
@@ -129581,8 +130809,8 @@
     ],
     "similar": [
       "N-20260617-01",
-      "N-20260817-07",
-      "N-20260702-28"
+      "N-20260702-28",
+      "N-20260817-07"
     ]
   },
   {
@@ -130070,7 +131298,7 @@
     "similar": [
       "N-20261209-30",
       "N-20261002-26",
-      "N-20261129-13"
+      "N-20260310-16"
     ]
   },
   {
@@ -139219,7 +140447,7 @@
     "similar": [
       "N-20260314-24",
       "N-20260916-33",
-      "N-20261214-34"
+      "N-20261031-22"
     ]
   },
   {
@@ -141968,8 +143196,8 @@
     ],
     "similar": [
       "N-20260402-23",
-      "N-20260722-02",
-      "N-20260916-30"
+      "N-20260916-30",
+      "N-20260722-02"
     ]
   },
   {
@@ -142437,8 +143665,8 @@
     ],
     "similar": [
       "N-20260910-08",
-      "N-20260126-21",
-      "N-20260915-15"
+      "N-20260915-15",
+      "N-20260126-21"
     ]
   },
   {
@@ -144476,8 +145704,8 @@
       }
     ],
     "similar": [
-      "N-20261023-12",
       "N-20260414-12",
+      "N-20261023-12",
       "N-20260907-01"
     ]
   },
@@ -147347,7 +148575,7 @@
     "similar": [
       "N-20260525-22",
       "N-20261105-32",
-      "N-20260812-10"
+      "N-20261129-12"
     ]
   },
   {
@@ -147526,7 +148754,7 @@
     "similar": [
       "N-20260121-08",
       "N-20260127-22",
-      "N-20261124-01"
+      "N-20260216-04"
     ]
   },
   {
@@ -147556,7 +148784,7 @@
     "similar": [
       "N-20260706-01",
       "N-20261122-24",
-      "N-20260816-14"
+      "N-20260317-03"
     ]
   },
   {
@@ -148382,8 +149610,8 @@
     ],
     "similar": [
       "N-20260217-06",
-      "N-20260607-08",
-      "N-20261002-13"
+      "N-20261002-13",
+      "N-20260607-08"
     ]
   },
   {
@@ -149907,7 +151135,7 @@
     "similar": [
       "N-20260826-10",
       "N-20260908-27",
-      "N-20260821-21"
+      "N-20261208-21"
     ]
   },
   {
@@ -150410,8 +151638,8 @@
     ],
     "similar": [
       "N-20260710-09",
-      "N-20261205-02",
-      "N-20260726-17"
+      "N-20260726-17",
+      "N-20261205-02"
     ]
   },
   {
@@ -151065,8 +152293,8 @@
     ],
     "similar": [
       "N-20260630-10",
-      "N-20260819-04",
-      "N-20260412-03"
+      "N-20260412-03",
+      "N-20260819-04"
     ]
   },
   {
@@ -153694,7 +154922,7 @@
     "similar": [
       "N-20260503-09",
       "N-20260412-04",
-      "N-20260921-02"
+      "N-20261221-04"
     ]
   },
   {
@@ -155489,9 +156717,9 @@
       }
     ],
     "similar": [
+      "N-20261220-17",
       "N-20260208-03",
-      "N-20260502-19",
-      "N-20260124-02"
+      "N-20260502-19"
     ]
   },
   {
@@ -155673,7 +156901,7 @@
     "similar": [
       "N-20260816-02",
       "N-20260309-10",
-      "N-20261219-23"
+      "N-20261220-02"
     ]
   },
   {
@@ -155914,8 +157142,8 @@
       }
     ],
     "similar": [
-      "N-20260330-17",
       "N-20260802-32",
+      "N-20260330-17",
       "N-20260625-20"
     ]
   },
@@ -156126,7 +157354,7 @@
     "similar": [
       "N-20261031-22",
       "N-20261214-34",
-      "N-20260330-09"
+      "N-20261220-17"
     ]
   },
   {
@@ -156274,8 +157502,8 @@
       }
     ],
     "similar": [
-      "N-20261202-28",
       "N-20261007-26",
+      "N-20261202-28",
       "N-20261104-31"
     ]
   },
@@ -157542,8 +158770,8 @@
     ],
     "similar": [
       "N-20260814-08",
-      "N-20261005-18",
-      "N-20260730-17"
+      "N-20260730-17",
+      "N-20261005-18"
     ]
   },
   {
@@ -158926,9 +160154,9 @@
       }
     ],
     "similar": [
+      "N-20261220-17",
       "N-20260520-16",
-      "N-20260314-24",
-      "N-20260727-23"
+      "N-20260314-24"
     ]
   },
   {
@@ -160953,8 +162181,8 @@
     ],
     "similar": [
       "N-20261002-37",
-      "N-20260805-04",
-      "N-20260918-21"
+      "N-20260918-21",
+      "N-20260805-04"
     ]
   },
   {
@@ -164787,7 +166015,7 @@
     "similar": [
       "N-20261109-23",
       "N-20260324-02",
-      "N-20260411-02"
+      "N-20261020-03"
     ]
   },
   {
@@ -165926,7 +167154,7 @@
     "similar": [
       "N-20261021-14",
       "N-20260709-21",
-      "N-20260705-03"
+      "N-20261003-39"
     ]
   },
   {
@@ -166809,9 +168037,9 @@
       }
     ],
     "similar": [
+      "N-20261221-11",
       "N-20260109-05",
-      "N-20260903-18",
-      "N-20260122-24"
+      "N-20260903-18"
     ]
   },
   {
@@ -170140,8 +171368,8 @@
       }
     ],
     "similar": [
-      "N-20260805-04",
       "N-20260903-29",
+      "N-20260805-04",
       "N-20261015-01"
     ]
   },
@@ -170388,8 +171616,8 @@
       }
     ],
     "similar": [
-      "N-20261105-24",
       "N-20260326-03",
+      "N-20261105-24",
       "N-20260217-05"
     ]
   },
@@ -171303,7 +172531,7 @@
     "similar": [
       "N-20260423-06",
       "N-20260930-10",
-      "N-20260507-02"
+      "N-20260804-04"
     ]
   },
   {
@@ -173838,8 +175066,8 @@
     ],
     "similar": [
       "N-20260918-28",
-      "N-20261125-30",
-      "N-20260529-26"
+      "N-20260529-26",
+      "N-20261125-30"
     ]
   },
   {
@@ -176236,8 +177464,8 @@
     ],
     "similar": [
       "N-20260720-05",
-      "N-20260728-21",
-      "N-20260915-07"
+      "N-20260915-07",
+      "N-20260728-21"
     ]
   },
   {
@@ -179685,7 +180913,7 @@
     "similar": [
       "N-20261213-24",
       "N-20260202-13",
-      "N-20261016-11"
+      "N-20261220-20"
     ]
   },
   {
@@ -181337,7 +182565,7 @@
     "similar": [
       "N-20260421-03",
       "N-20260919-03",
-      "N-20260818-33"
+      "N-20260507-21"
     ]
   },
   {
@@ -183082,8 +184310,8 @@
     ],
     "similar": [
       "N-20261121-25",
-      "N-20260107-03",
-      "N-20260128-27"
+      "N-20261220-14",
+      "N-20260107-03"
     ]
   },
   {
@@ -184404,9 +185632,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20261023-13",
-      "N-20261128-27",
-      "N-20260418-04"
+      "N-20261128-27"
     ]
   },
   {
@@ -188016,7 +189244,7 @@
     "similar": [
       "N-20260225-07",
       "N-20261215-34",
-      "N-20260716-07"
+      "N-20260116-20"
     ]
   },
   {
@@ -190114,7 +191342,7 @@
     "similar": [
       "N-20260923-01",
       "N-20260922-19",
-      "N-20261029-37"
+      "N-20260115-23"
     ]
   },
   {
@@ -196751,8 +197979,8 @@
     ],
     "similar": [
       "N-20260904-20",
-      "N-20261028-13",
-      "N-20260828-17"
+      "N-20260828-17",
+      "N-20261028-13"
     ]
   },
   {
@@ -198337,7 +199565,7 @@
     "similar": [
       "N-20260324-14",
       "N-20260212-01",
-      "N-20260608-11"
+      "N-20260420-21"
     ]
   },
   {
@@ -203430,8 +204658,8 @@
       }
     ],
     "similar": [
-      "N-20261020-25",
       "N-20260519-09",
+      "N-20261020-25",
       "N-20260129-24"
     ]
   },
@@ -204003,7 +205231,7 @@
     "similar": [
       "N-20261110-23",
       "N-20260121-01",
-      "N-20261212-27"
+      "N-20261119-10"
     ]
   },
   {
@@ -205055,8 +206283,8 @@
     ],
     "similar": [
       "N-20260705-16",
-      "N-20260809-32",
-      "N-20260527-17"
+      "N-20260527-17",
+      "N-20260809-32"
     ]
   },
   {
@@ -205547,7 +206775,7 @@
     "similar": [
       "N-20260524-03",
       "N-20260826-09",
-      "N-20260801-19"
+      "N-20260127-23"
     ]
   },
   {
@@ -207055,8 +208283,8 @@
     ],
     "similar": [
       "N-20260619-10",
-      "N-20260118-21",
-      "N-20260902-27"
+      "N-20260902-27",
+      "N-20260118-21"
     ]
   },
   {
@@ -207982,7 +209210,7 @@
     "similar": [
       "N-20260410-19",
       "N-20260227-13",
-      "N-20261204-10"
+      "N-20261221-18"
     ]
   },
   {
@@ -210266,7 +211494,7 @@
     "similar": [
       "N-20260430-20",
       "N-20260118-07",
-      "N-20261110-31"
+      "N-20261221-13"
     ]
   },
   {
@@ -210444,8 +211672,8 @@
     ],
     "similar": [
       "N-20260625-26",
-      "N-20260827-24",
-      "N-20260529-17"
+      "N-20260529-17",
+      "N-20260827-24"
     ]
   },
   {
@@ -211143,8 +212371,8 @@
       }
     ],
     "similar": [
-      "N-20261214-31",
       "N-20260117-21",
+      "N-20261214-31",
       "N-20261214-32"
     ]
   },
@@ -213744,8 +214972,8 @@
     ],
     "similar": [
       "N-20260914-25",
-      "N-20261126-33",
-      "N-20260123-15"
+      "N-20261220-15",
+      "N-20261126-33"
     ]
   },
   {
@@ -214542,7 +215770,7 @@
     "similar": [
       "N-20260916-09",
       "N-20260328-03",
-      "N-20260127-03"
+      "N-20260223-07"
     ]
   },
   {
@@ -216111,7 +217339,7 @@
     "similar": [
       "N-20260830-22",
       "N-20260316-29",
-      "N-20260420-01"
+      "N-20261220-15"
     ]
   },
   {
@@ -217035,7 +218263,7 @@
     "similar": [
       "N-20261015-19",
       "N-20260612-11",
-      "N-20260819-27"
+      "N-20261221-01"
     ]
   },
   {
@@ -219898,7 +221126,7 @@
     "similar": [
       "N-20260622-04",
       "N-20260510-28",
-      "N-20260228-05"
+      "N-20261221-13"
     ]
   },
   {
@@ -220769,8 +221997,8 @@
     ],
     "similar": [
       "N-20260505-13",
-      "N-20260512-27",
-      "N-20260802-30"
+      "N-20260802-30",
+      "N-20260512-27"
     ]
   },
   {
@@ -220887,8 +222115,8 @@
     ],
     "similar": [
       "N-20261021-23",
-      "N-20260727-20",
-      "N-20260512-24"
+      "N-20260512-24",
+      "N-20260727-20"
     ]
   },
   {
@@ -221708,7 +222936,7 @@
     "similar": [
       "N-20260516-20",
       "N-20260807-01",
-      "N-20260801-17"
+      "N-20260512-09"
     ]
   },
   {
@@ -222616,7 +223844,7 @@
     "similar": [
       "N-20261105-02",
       "N-20260802-28",
-      "N-20260107-09"
+      "N-20261122-16"
     ]
   },
   {
@@ -222676,7 +223904,7 @@
     "similar": [
       "N-20260212-12",
       "N-20260205-13",
-      "N-20261128-36"
+      "N-20261029-10"
     ]
   },
   {
@@ -223068,8 +224296,8 @@
     ],
     "similar": [
       "N-20260421-03",
-      "N-20260708-10",
-      "N-20260420-03"
+      "N-20260420-03",
+      "N-20260708-10"
     ]
   },
   {
@@ -225298,9 +226526,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260911-32",
-      "N-20260101-02",
-      "N-20260104-05"
+      "N-20260101-02"
     ]
   },
   {
@@ -228311,7 +229539,7 @@
     "similar": [
       "N-20260401-07",
       "N-20260202-05",
-      "N-20260510-09"
+      "N-20261119-33"
     ]
   },
   {
@@ -228815,8 +230043,8 @@
     ],
     "similar": [
       "N-20260409-01",
-      "N-20260226-25",
-      "N-20260911-32"
+      "N-20261221-13",
+      "N-20260226-25"
     ]
   },
   {
@@ -229115,7 +230343,7 @@
     "similar": [
       "N-20260930-29",
       "N-20260210-02",
-      "N-20260609-03"
+      "N-20261020-38"
     ]
   },
   {
@@ -233111,8 +234339,8 @@
     ],
     "similar": [
       "N-20260622-04",
-      "N-20260321-30",
-      "N-20261112-01"
+      "N-20261221-13",
+      "N-20260321-30"
     ]
   },
   {
@@ -233140,8 +234368,8 @@
       }
     ],
     "similar": [
-      "N-20260531-26",
       "N-20260825-18",
+      "N-20260531-26",
       "N-20261105-11"
     ]
   },
@@ -234149,7 +235377,7 @@
     "similar": [
       "N-20260301-09",
       "N-20260118-06",
-      "N-20261023-07"
+      "N-20261220-02"
     ]
   },
   {
@@ -235557,8 +236785,8 @@
     ],
     "similar": [
       "N-20260910-01",
-      "N-20261017-20",
-      "N-20260427-09"
+      "N-20260427-09",
+      "N-20261017-20"
     ]
   },
   {
@@ -236066,8 +237294,8 @@
     ],
     "similar": [
       "N-20261129-06",
-      "N-20260508-02",
-      "N-20260930-10"
+      "N-20260930-10",
+      "N-20260508-02"
     ]
   },
   {
@@ -236371,8 +237599,8 @@
     ],
     "similar": [
       "N-20260130-02",
-      "N-20260301-22",
-      "N-20260906-08"
+      "N-20260906-08",
+      "N-20260329-32"
     ]
   },
   {
@@ -238447,8 +239675,8 @@
     ],
     "similar": [
       "N-20260421-04",
-      "N-20260511-05",
-      "N-20261125-21"
+      "N-20261125-21",
+      "N-20260511-05"
     ]
   },
   {
@@ -241463,7 +242691,7 @@
     "similar": [
       "N-20260603-02",
       "N-20261203-15",
-      "N-20260607-03"
+      "N-20261221-01"
     ]
   },
   {
@@ -242278,8 +243506,8 @@
       }
     ],
     "similar": [
-      "N-20260826-08",
       "N-20260207-02",
+      "N-20260826-08",
       "N-20260720-03"
     ]
   },
@@ -243529,7 +244757,7 @@
     "similar": [
       "N-20260810-14",
       "N-20261107-27",
-      "N-20260718-01"
+      "N-20261022-37"
     ]
   },
   {
@@ -249451,8 +250679,8 @@
     ],
     "similar": [
       "N-20260528-13",
-      "N-20261102-14",
-      "N-20261014-09"
+      "N-20261221-08",
+      "N-20261102-14"
     ]
   },
   {
@@ -253002,7 +254230,7 @@
     "similar": [
       "N-20260401-14",
       "N-20260401-16",
-      "N-20260331-18"
+      "N-20260227-29"
     ]
   },
   {
@@ -254754,7 +255982,7 @@
     "similar": [
       "N-20260407-02",
       "N-20261117-29",
-      "N-20261020-25"
+      "N-20260519-09"
     ]
   },
   {
@@ -255232,9 +256460,9 @@
       }
     ],
     "similar": [
+      "N-20261220-12",
       "N-20261102-07",
-      "N-20260701-25",
-      "N-20261027-10"
+      "N-20260701-25"
     ]
   },
   {
@@ -259720,9 +260948,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20261013-03",
-      "N-20260719-09",
-      "N-20260728-21"
+      "N-20260719-09"
     ]
   },
   {
@@ -260448,8 +261676,8 @@
     ],
     "similar": [
       "N-20261021-13",
-      "N-20260721-22",
-      "N-20261014-32"
+      "N-20261014-32",
+      "N-20260721-22"
     ]
   },
   {
@@ -263322,7 +264550,7 @@
     "similar": [
       "N-20260119-09",
       "N-20261112-09",
-      "N-20261210-34"
+      "N-20261221-11"
     ]
   },
   {
@@ -264355,7 +265583,7 @@
     "similar": [
       "N-20260328-22",
       "N-20260327-15",
-      "N-20261006-25"
+      "N-20260218-16"
     ]
   },
   {
@@ -266024,7 +267252,7 @@
     "similar": [
       "N-20260916-12",
       "N-20261211-22",
-      "N-20260314-07"
+      "N-20260822-26"
     ]
   },
   {
@@ -266294,9 +267522,9 @@
       }
     ],
     "similar": [
+      "N-20261221-06",
       "N-20260911-25",
-      "N-20261203-10",
-      "N-20260520-16"
+      "N-20261203-10"
     ]
   },
   {
@@ -266902,8 +268130,8 @@
       }
     ],
     "similar": [
-      "N-20260906-24",
       "N-20260404-31",
+      "N-20260906-24",
       "N-20260430-16"
     ]
   },
@@ -274266,7 +275494,7 @@
     ],
     "similar": [
       "N-20260127-07",
-      "N-20261003-49",
+      "N-20261118-26",
       "N-20260709-21"
     ]
   },
@@ -276558,7 +277786,7 @@
     "similar": [
       "N-20261124-39",
       "N-20260915-32",
-      "N-20260426-25"
+      "N-20260923-06"
     ]
   },
   {
@@ -277405,7 +278633,7 @@
     "similar": [
       "N-20260829-08",
       "N-20261019-18",
-      "N-20261109-23"
+      "N-20260418-16"
     ]
   },
   {
@@ -278280,7 +279508,7 @@
     "similar": [
       "N-20260624-15",
       "N-20260611-27",
-      "N-20261030-05"
+      "N-20260504-09"
     ]
   },
   {
@@ -279363,7 +280591,7 @@
     "similar": [
       "N-20260510-23",
       "N-20261110-20",
-      "N-20260807-04"
+      "N-20260225-17"
     ]
   },
   {
@@ -279489,7 +280717,7 @@
     "similar": [
       "N-20260301-16",
       "N-20261209-22",
-      "N-20260227-26"
+      "N-20261220-18"
     ]
   },
   {
@@ -279847,9 +281075,9 @@
       }
     ],
     "similar": [
-      "N-20261011-25",
-      "N-20260116-17",
-      "N-20261020-15"
+      "N-20261220-05",
+      "N-20261220-02",
+      "N-20261011-25"
     ]
   },
   {
@@ -286446,8 +287674,8 @@
       }
     ],
     "similar": [
-      "N-20261028-13",
       "N-20260218-30",
+      "N-20261028-13",
       "N-20260913-03"
     ]
   },
@@ -287477,9 +288705,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260220-03",
-      "N-20260727-03",
-      "N-20260504-07"
+      "N-20260727-03"
     ]
   },
   {
@@ -288781,9 +290009,9 @@
       }
     ],
     "similar": [
+      "N-20261221-17",
       "N-20260726-27",
-      "N-20260110-19",
-      "N-20261115-37"
+      "N-20260110-19"
     ]
   },
   {
@@ -289090,8 +290318,8 @@
     ],
     "similar": [
       "N-20260618-22",
-      "N-20260729-02",
-      "N-20260221-07"
+      "N-20260221-07",
+      "N-20260729-02"
     ]
   },
   {
@@ -289299,9 +290527,9 @@
       }
     ],
     "similar": [
+      "N-20261220-04",
       "N-20261010-14",
-      "N-20260528-01",
-      "N-20260612-25"
+      "N-20260528-01"
     ]
   },
   {
@@ -289358,9 +290586,9 @@
       }
     ],
     "similar": [
-      "N-20260304-17",
       "N-20261129-12",
-      "N-20260219-05"
+      "N-20260304-17",
+      "N-20260824-23"
     ]
   },
   {
@@ -289388,8 +290616,8 @@
       }
     ],
     "similar": [
-      "N-20261020-06",
       "N-20261103-03",
+      "N-20261020-06",
       "N-20260411-08"
     ]
   },
@@ -289691,7 +290919,7 @@
     "similar": [
       "N-20260429-06",
       "N-20260127-03",
-      "N-20260518-07"
+      "N-20260324-08"
     ]
   },
   {
@@ -292423,7 +293651,7 @@
     "similar": [
       "N-20260611-24",
       "N-20260821-09",
-      "N-20260421-26"
+      "N-20261220-17"
     ]
   },
   {
@@ -293270,7 +294498,7 @@
     "similar": [
       "N-20261106-25",
       "N-20260117-24",
-      "N-20261022-03"
+      "N-20260323-20"
     ]
   },
   {
@@ -294365,8 +295593,8 @@
     ],
     "similar": [
       "N-20260428-29",
-      "N-20260914-31",
-      "N-20260911-32"
+      "N-20261221-13",
+      "N-20260914-31"
     ]
   },
   {
@@ -295509,7 +296737,7 @@
     "similar": [
       "N-20261112-01",
       "N-20261214-35",
-      "N-20260311-24"
+      "N-20261221-13"
     ]
   },
   {
@@ -296837,7 +298065,7 @@
     "similar": [
       "N-20260729-09",
       "N-20260308-20",
-      "N-20260908-04"
+      "N-20260303-23"
     ]
   },
   {
@@ -299777,8 +301005,8 @@
     ],
     "similar": [
       "N-20260925-08",
-      "N-20260324-01",
-      "N-20260304-17"
+      "N-20260304-17",
+      "N-20260324-01"
     ]
   },
   {
@@ -300322,8 +301550,8 @@
     ],
     "similar": [
       "N-20261003-52",
-      "N-20260912-01",
-      "N-20260614-19"
+      "N-20260614-19",
+      "N-20260912-01"
     ]
   },
   {
@@ -305249,8 +306477,8 @@
     ],
     "similar": [
       "N-20260822-05",
-      "N-20260529-23",
-      "N-20261018-15"
+      "N-20261018-15",
+      "N-20260529-23"
     ]
   },
   {
@@ -305981,8 +307209,8 @@
     ],
     "similar": [
       "N-20260110-24",
-      "N-20260310-02",
-      "N-20260514-17"
+      "N-20260514-17",
+      "N-20260310-02"
     ]
   },
   {
@@ -308101,7 +309329,7 @@
     "similar": [
       "N-20261121-20",
       "N-20261021-31",
-      "N-20260316-10"
+      "N-20261221-19"
     ]
   },
   {
@@ -309039,7 +310267,7 @@
     "similar": [
       "N-20260618-07",
       "N-20260708-17",
-      "N-20261120-23"
+      "N-20261103-29"
     ]
   },
   {
@@ -309704,7 +310932,7 @@
     "similar": [
       "N-20260114-19",
       "N-20260411-02",
-      "N-20260302-10"
+      "N-20261130-31"
     ]
   },
   {
@@ -309978,8 +311206,8 @@
       }
     ],
     "similar": [
-      "N-20260815-02",
       "N-20260113-08",
+      "N-20260815-02",
       "N-20260817-09"
     ]
   },
@@ -310097,9 +311325,9 @@
       }
     ],
     "similar": [
+      "N-20261220-20",
       "N-20260925-27",
-      "N-20260604-11",
-      "N-20260328-04"
+      "N-20260604-11"
     ]
   },
   {
@@ -310278,8 +311506,8 @@
     ],
     "similar": [
       "N-20260911-13",
-      "N-20261126-25",
-      "N-20261005-17"
+      "N-20261005-17",
+      "N-20261126-25"
     ]
   },
   {
@@ -310486,8 +311714,8 @@
     ],
     "similar": [
       "N-20261209-13",
-      "N-20260504-01",
-      "N-20260616-01"
+      "N-20260616-01",
+      "N-20260504-01"
     ]
   },
   {
@@ -314573,9 +315801,9 @@
       }
     ],
     "similar": [
+      "N-20261220-17",
       "N-20260726-03",
-      "N-20261008-23",
-      "N-20260611-24"
+      "N-20261008-23"
     ]
   },
   {
@@ -314964,7 +316192,7 @@
     "similar": [
       "N-20260310-06",
       "N-20261015-13",
-      "N-20260731-19"
+      "N-20260322-01"
     ]
   },
   {
@@ -315658,9 +316886,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20260419-11",
-      "N-20260601-26",
-      "N-20260911-32"
+      "N-20260601-26"
     ]
   },
   {
@@ -316108,9 +317336,9 @@
       }
     ],
     "similar": [
+      "N-20261221-13",
       "N-20261205-13",
-      "N-20260416-02",
-      "N-20260911-32"
+      "N-20260416-02"
     ]
   },
   {
@@ -316296,7 +317524,7 @@
     "similar": [
       "N-20260425-27",
       "N-20260126-11",
-      "N-20260109-05"
+      "N-20261015-21"
     ]
   },
   {
@@ -318972,8 +320200,8 @@
     ],
     "similar": [
       "N-20260614-01",
-      "N-20260330-10",
-      "N-20260409-04"
+      "N-20261221-13",
+      "N-20260330-10"
     ]
   },
   {
@@ -322459,7 +323687,7 @@
     "similar": [
       "N-20260203-10",
       "N-20261207-06",
-      "N-20260911-32"
+      "N-20261221-13"
     ]
   },
   {
@@ -322847,8 +324075,8 @@
       }
     ],
     "similar": [
-      "N-20261006-03",
       "N-20261214-27",
+      "N-20261006-03",
       "N-20260913-04"
     ]
   },
@@ -323537,8 +324765,8 @@
       }
     ],
     "similar": [
-      "N-20260519-09",
       "N-20261020-25",
+      "N-20260519-09",
       "N-20261019-04"
     ]
   },
@@ -324346,7 +325574,7 @@
     "similar": [
       "N-20260624-14",
       "N-20261121-25",
-      "N-20260908-06"
+      "N-20261220-14"
     ]
   },
   {
@@ -324470,7 +325698,7 @@
     "similar": [
       "N-20261017-23",
       "N-20260928-27",
-      "N-20260326-01"
+      "N-20260213-04"
     ]
   },
   {
@@ -325193,7 +326421,7 @@
     "similar": [
       "N-20260224-11",
       "N-20260509-02",
-      "N-20260608-05"
+      "N-20261221-02"
     ]
   },
   {
@@ -326893,8 +328121,8 @@
     ],
     "similar": [
       "N-20261104-27",
-      "N-20260115-08",
-      "N-20260911-32"
+      "N-20261221-13",
+      "N-20260115-08"
     ]
   },
   {
@@ -326922,7 +328150,7 @@
     "similar": [
       "N-20260506-03",
       "N-20260219-06",
-      "N-20260621-10"
+      "N-20260701-07"
     ]
   },
   {
@@ -327106,8 +328334,8 @@
     ],
     "similar": [
       "N-20260117-25",
-      "N-20261129-13",
-      "N-20260523-09"
+      "N-20260523-09",
+      "N-20261129-13"
     ]
   },
   {
@@ -327350,7 +328578,7 @@
     "similar": [
       "N-20261011-14",
       "N-20261011-15",
-      "N-20261129-13"
+      "N-20260924-12"
     ]
   },
   {
@@ -328520,8 +329748,8 @@
     ],
     "similar": [
       "N-20260606-22",
-      "N-20260117-25",
-      "N-20261111-15"
+      "N-20261031-26",
+      "N-20260117-25"
     ]
   },
   {
@@ -329235,8 +330463,8 @@
     ],
     "similar": [
       "N-20260819-14",
-      "N-20260901-04",
-      "N-20260131-10"
+      "N-20261221-11",
+      "N-20260901-04"
     ]
   },
   {
@@ -329295,8 +330523,8 @@
     ],
     "similar": [
       "N-20260720-05",
-      "N-20260726-03",
-      "N-20261206-15"
+      "N-20261220-17",
+      "N-20260726-03"
     ]
   },
   {
